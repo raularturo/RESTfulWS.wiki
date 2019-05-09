@@ -1,1 +1,3 @@
-Baia baia
+Esta es la evidencia final de la materia de Computación avanzada en Java, esta evidencia funciona como un RESTful Api en la cual se pueden hacer métodos como GET y POST para hacer consultas y/o hacer modificaciones en los datos del servidor. Esta evidencia esta basada en la actividad número 12 del curso Computación avanzada en Java para Tecmilenio.
+
+Las dependencias son en su mayoría de "Maven" con el framework "Spring", al igual se requieren dependencias para el funcionamiento correcto en un ambiente de producción o desarrollo "Tomcat" de "Apache".
